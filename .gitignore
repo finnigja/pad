@@ -1,0 +1,10 @@
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+Pad.app/
+.DS_Store
+.claude/
+Pad.icns
+Pad.iconset/
